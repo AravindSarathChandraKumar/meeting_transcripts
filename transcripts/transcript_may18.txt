@@ -1,0 +1,48 @@
+Microsoft Teams Stand-Up Meeting Transcript
+Date: May 18, 2026
+Time: 9:00 AM - 9:15 AM
+Participants: Sarah Chen, Mike Rodriguez, Priya Patel
+
+---
+
+[9:00 AM]
+Sarah Chen: Good morning team! Let's kick off our Monday stand-up. I'll start us off. Over the weekend, I reviewed the authentication module feedback and made some improvements. Today, I'm working on the password reset functionality - specifically the email templates and the token expiration logic. No blockers right now.
+
+[9:02 AM]
+Mike Rodriguez: Morning everyone! So on Friday I finished the query optimization work, and I'm happy to report we've seen a 40% improvement in dashboard load times on staging. Today, I'm going to start working on the data export feature that's been requested by the product team. I'll need to coordinate with Priya on the API endpoints for this. No blockers at the moment.
+
+[9:04 AM]
+Priya Patel: That's great news on the performance Mike! Yes, let's sync up after this call about the export API. For my update - I completed the Firebase push notification integration on Friday and it's working well in testing. Today I'm moving on to implementing in-app notifications and the notification preferences UI. I do have one question though - should we store notification history in the database or just keep it in-memory?
+
+[9:06 AM]
+Sarah Chen: Good question Priya. Let's store it in the database for at least 30 days so users can review their notification history. We can add a cleanup job to archive older notifications.
+
+[9:07 AM]
+Mike Rodriguez: Agreed. I can help set up that cleanup job if needed.
+
+[9:08 AM]
+Priya Patel: Perfect, thanks both! That clarifies things for me.
+
+[9:09 AM]
+Sarah Chen: Before we wrap up, just a reminder that we have our sprint review this afternoon at 3 PM. Also, the production deployment is scheduled for Friday morning at 10 AM. We'll do a final QA session on Thursday.
+
+[9:10 AM]
+Mike Rodriguez: I'll make sure the database migrations are ready by Wednesday so we have time to test them thoroughly.
+
+[9:11 AM]
+Priya Patel: And I'll have the mobile app builds ready for QA by Wednesday afternoon.
+
+[9:12 AM]
+Sarah Chen: Excellent coordination everyone. One more thing - Emily mentioned she'll be out tomorrow for a doctor's appointment, so if anyone needs to sync with her on the UI work, try to catch her today.
+
+[9:13 AM]
+Mike Rodriguez: Thanks for the heads up. I'll reach out to her about the export feature UI this morning.
+
+[9:14 AM]
+Sarah Chen: Great! Anything else before we close out?
+
+[9:14 AM]
+Priya Patel: Nothing from me. Have a great day everyone!
+
+[9:15 AM]
+Sarah Chen: Thanks team! Let's make it a productive week. Meeting adjourned!
